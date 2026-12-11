@@ -1,7 +1,7 @@
 // Service worker for the phone app. Filled in at build time (see vite.web.config.ts).
-const VERSION = '0.2.2-mxiqol4g'
+const VERSION = '0.2.3-mxirbi31'
 const SHELL = 'concrete-shell-' + VERSION
-const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","assets/index-D-CZT9Ba.js","assets/App-C1wT3dWF.js","assets/api-2mbgf2ZR.js","assets/esm-Cjt7aG1D.js","assets/esm-CpeQ4ZHO.js","assets/esm-DRCbLx3G.js","assets/rrule-uTaMfFUu.js","assets/sync-GFwn1Z1C.js","assets/types-Cc9OykKX.js","assets/updates-BU6GAjfu.js","assets/web-Cz17Ul3Y.js","assets/web-DaYuGgny.js","assets/web-LKzUtwNO.js","assets/index-lihU--nZ.css","assets/logo-AbkVrrah.png"]
+const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","assets/index-B8bo2dzy.js","assets/App-KHaib6Qm.js","assets/api-BmTl_n9Z.js","assets/esm-BMn45c0h.js","assets/esm-CZxgW7dA.js","assets/esm-DWxnpecn.js","assets/rrule-uTaMfFUu.js","assets/sync-DKb1AmmW.js","assets/types-Cc9OykKX.js","assets/updates-eKL_Is4U.js","assets/web-Duc9Vx3o.js","assets/web-wgdrPyyG.js","assets/web-zKqRbDG_.js","assets/index-lihU--nZ.css","assets/logo-AbkVrrah.png"]
 
 // Download the whole new version, but only switch to it when the Update button is tapped.
 self.addEventListener('install', (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(PRECACHE))))
@@ -36,7 +36,7 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || url.origin !== location.origin) return
   const scope = new URL(self.registration.scope).pathname
   if (url.pathname.startsWith(scope + 'media/')) return e.respondWith(media(e.request))
-  if (url.pathname.endsWith('/oauth.html') || url.pathname.endsWith('/sw.js')) return
+  if (url.pathname.endsWith('/oauth.html') || url.pathname.endsWith('/sw.js') || url.pathname.endsWith('/version.json')) return
   e.respondWith(
     (async () => {
       const cache = await caches.open(SHELL)
