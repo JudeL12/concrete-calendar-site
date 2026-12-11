@@ -1,0 +1,1 @@
+var e=[`#F97316`,`#0EA5E9`,`#14B8A6`,`#8B5CF6`,`#F43F5E`,`#EAB308`,`#64748B`,`#22C55E`],t=[`default`,`red`,`orange`,`yellow`,`green`,`teal`,`blue`,`purple`,`pink`,`brown`,`gray`],n=[`#F97316`,`#EF4444`,`#EAB308`,`#22C55E`,`#14B8A6`,`#3B82F6`,`#8B5CF6`,`#EC4899`,`#78716C`],r=e=>`${globalThis.concreteMediaBase??`concrete-media://m/`}${e}`;export{r as i,n,t as r,e as t};
