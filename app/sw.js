@@ -1,5 +1,5 @@
 // Service worker for the phone app. Filled in at build time (see vite.web.config.ts).
-const VERSION = '0.2.0-mxinic7r'
+const VERSION = '0.2.0-mxinticl'
 const SHELL = 'concrete-shell-' + VERSION
 const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","assets/index-DDaxJWAO.js","assets/App-DaDwlH93.js","assets/api-CwTcsnn4.js","assets/sync-ILomfWIa.js","assets/types-Cc9OykKX.js","assets/updates-LeeWwOMg.js","assets/index-BNN4kSlM.css","assets/logo-AbkVrrah.png"]
 
