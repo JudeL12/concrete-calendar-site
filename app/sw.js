@@ -1,7 +1,7 @@
 // Service worker for the phone app. Filled in at build time (see vite.web.config.ts).
-const VERSION = '0.2.4-my87k6o1'
+const VERSION = '0.2.5-my8bq7c5'
 const SHELL = 'concrete-shell-' + VERSION
-const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","assets/index-DCZFt07l.js","assets/App-BtrEIaql.js","assets/SharedNoteView-CfpTMfWR.js","assets/api-D3yxooT5.js","assets/esm-BknYUMbk.js","assets/esm-BnubRsoU.js","assets/esm-ygfAFifF.js","assets/hooks-D1Jb2XBM.js","assets/notes-CltHeq73.js","assets/rrule-D0MSZPku.js","assets/share-C83jYAUV.js","assets/sync-DRloHDSz.js","assets/types-Cc9OykKX.js","assets/updates-BVUkb18L.js","assets/web-557D-chk.js","assets/web-CccdC9r4.js","assets/web-Q6SVA4W7.js","assets/index-DCiWkg1N.css","assets/logo-AbkVrrah.png"]
+const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","assets/index-7mVP8Vkv.js","assets/App-5tn7M6Tc.js","assets/LiveNoteView-BdsHeDvr.js","assets/NoteEditor-y-lIxrpd.js","assets/SharedNoteView-CPx2ISct.js","assets/api-tN3hzIHY.js","assets/esm-BIm7mQig.js","assets/esm-CJbxER20.js","assets/esm-Dt-9wNIn.js","assets/hooks-BVdiWoaQ.js","assets/live-CoOJLgjr.js","assets/notes-CltHeq73.js","assets/rrule-D0MSZPku.js","assets/share-D6u6CBR9.js","assets/sync-BgZWsHRY.js","assets/types-Cc9OykKX.js","assets/updates-BXr9oWxx.js","assets/web-Bemo13Fi.js","assets/web-CQSMzzav.js","assets/web-qn0GIUbW.js","assets/index-ILAUX4Kr.css","assets/logo-AbkVrrah.png"]
 
 // Download the whole new version, but only switch to it when the Update button is tapped.
 self.addEventListener('install', (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(PRECACHE))))
