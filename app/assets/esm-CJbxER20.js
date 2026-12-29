@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-Bemo13Fi.js","./sync-BgZWsHRY.js","./index-7mVP8Vkv.js","./index-ILAUX4Kr.css","./types-Cc9OykKX.js"])))=>i.map(i=>d[i]);
-import{o as e}from"./sync-BgZWsHRY.js";import{t}from"./index-7mVP8Vkv.js";var n=e(`Browser`,{web:()=>t(()=>import(`./web-Bemo13Fi.js`).then(e=>new e.BrowserWeb),__vite__mapDeps([0,1,2,3,4]),import.meta.url)});export{n as Browser};
